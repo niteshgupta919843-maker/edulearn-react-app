@@ -1,0 +1,61 @@
+/* HERO */
+.explore-hero {
+  background: linear-gradient(120deg, #262b36, #4facfe);
+  color: white;
+  padding: 70px 20px;
+  text-align: center;
+
+}
+
+.explore-hero h1 {
+  font-size: 34px;
+}
+
+/* SECTION */
+.explore-section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+/* CARD */
+.explore-card {
+  background: white;
+  border-radius: 8px;
+  padding: 22px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.explore-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.explore-card h3 {
+  color: #005eff;
+  margin-bottom: 6px;
+}
+
+.explore-card span {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.explore-card button {
+  background: #005eff;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.explore-card button:hover {
+  background: #003fba;
+}

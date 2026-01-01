@@ -1,0 +1,43 @@
+/* HERO */
+.success-hero {
+  background: linear-gradient(120deg, #005eff, #4facfe);
+  color: white;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.success-hero h1 {
+  font-size: 32px;
+}
+
+.success-hero p {
+  opacity: 0.9;
+}
+
+/* DASHBOARD */
+.dashboard-section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.dash-card {
+  background: white;
+  padding: 22px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.dash-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.dash-card h3 {
+  color: #005eff;
+}

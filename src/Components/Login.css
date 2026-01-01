@@ -1,0 +1,89 @@
+/* HERO */
+.login-hero {
+  background: linear-gradient(120deg, #80afc1, #4facfe);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.login-hero h1 {
+  font-size: 34px;
+}
+
+.login-hero p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* SECTION */
+.login-section {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+/* BOX */
+.login-box {
+  width: 320px;
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-box h2 {
+  color: #005eff;
+  margin-bottom: 15px;
+}
+
+/* INPUT */
+.login-box input {
+  width: 100%;
+  padding: 9px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* BUTTON */
+.login-box button {
+  width: 100%;
+  background: #005eff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #003fba;
+}
+
+/* LINKS */
+.forgot {
+  margin-top: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #444;
+}
+
+.signup {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+ span  {
+  color: #162185;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+a{
+  text-decoration: none;
+}

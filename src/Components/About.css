@@ -1,0 +1,111 @@
+/* HERO */
+.about-hero {
+  background: linear-gradient(120deg, #64c7d8, #acd6f2);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+
+}
+
+.about-hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* CONTENT */
+.about-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  display: flex;
+  gap: 30px;
+}
+
+.about-text {
+  flex: 2;
+}
+
+.about-text h2 {
+  color: #005eff;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  color: #444;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.about-box {
+  flex: 1;
+  background: #f8f9fc;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.about-box h3 {
+  color: #005eff;
+  margin-bottom: 6px;
+}
+
+/* STATS */
+.about-stats {
+  background: #0b1d43;
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+}
+
+/* VALUES */
+.about-values {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-values h2 {
+  margin-bottom: 30px;
+}
+
+.value-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  max-width: 1000px;
+  margin: auto;
+}
+
+.value-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.value-card h4 {
+  color: #005eff;
+  margin-bottom: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+  .about-content {
+    flex-direction: column;
+  }
+
+  .about-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
